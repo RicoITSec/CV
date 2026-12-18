@@ -400,6 +400,36 @@ function applyTheme(theme) {
   if (meta) meta.setAttribute('content', isDark ? '#242424' : '#f5f5dc');
 }
 
+
+Object.assign(TRANSLATIONS, {
+  'JUNIOR CYBERSECURITY · IAM · SOC L1 · WEB DEVELOPMENT · JAPAN-BASED / REMOTE · INTERNATIONAL': {
+    fr:'CYBERSÉCURITÉ JUNIOR · IAM · SOC L1 · DÉVELOPPEMENT WEB · BASÉ AU JAPON / TÉLÉTRAVAIL · INTERNATIONAL',
+    ja:'ジュニア サイバーセキュリティ · IAM · SOC L1 · Web開発 · 日本拠点 / リモート · 海外'
+  },
+  'Junior cybersecurity professional with completed Google, Microsoft and IBM Cybersecurity Analyst certificates, supported by practical labs in IAM, incident response, Linux permissions, SQL and Python fundamentals. Also brings a web-development foundation across HTML, CSS, JavaScript, React, PHP and MySQL, plus professional French–English language work since 2023. Based in Japan and targeting realistic junior opportunities (0–3 years), including remote and international roles.': {
+    fr:'Profil junior en cybersécurité, titulaire des certificats Google, Microsoft et IBM Cybersecurity Analyst. Formation pratique en IAM, réponse aux incidents, permissions Linux, SQL et fondamentaux Python. Dispose également de bases en développement web (HTML, CSS, JavaScript, React, PHP et MySQL) et d’une expérience professionnelle en annotation vocale et traduction français–anglais depuis 2023. Basé au Japon, recherche des opportunités junior réalistes (0 à 3 ans), en télétravail ou à l’international.',
+    ja:'Google、Microsoft、IBMのCybersecurity Analyst認定を修了したジュニア サイバーセキュリティ人材です。IAM、インシデント対応、Linux権限、SQL、Python基礎の実践学習に取り組んでいます。HTML、CSS、JavaScript、React、PHP、MySQLのWeb開発基礎も備え、2023年から音声アノテーションと仏英翻訳の職務経験があります。日本を拠点に、0〜3年相当の現実的なジュニア職（リモート・海外を含む）を希望しています。'
+  },
+  'Google · Microsoft · IBM Cybersecurity · Completed': {
+    fr:'Google · Microsoft · IBM Cybersecurity · Terminés',
+    ja:'Google · Microsoft · IBM Cybersecurity · 修了'
+  },
+  'Web Developer CV ↗': {fr:'CV Développeur web ↗',ja:'Web開発者 CV ↗'},
+  'JUNIOR WEB DEVELOPER · FRONT-END · PHP / MYSQL · JAPAN-BASED / REMOTE': {
+    fr:'DÉVELOPPEUR WEB JUNIOR · FRONT-END · PHP / MYSQL · BASÉ AU JAPON / TÉLÉTRAVAIL',
+    ja:'ジュニア Web開発者 · フロントエンド · PHP / MYSQL · 日本拠点 / リモート'
+  },
+  'Junior Web Developer · Front-End & Web Integration': {
+    fr:'Développeur web junior · Front-end & intégration web',
+    ja:'ジュニア Web開発者 · フロントエンド & Web実装'
+  },
+  'Cybersecurity CV ↗': {fr:'CV Cybersécurité ↗',ja:'サイバーセキュリティ CV ↗'},
+  'View development projects': {fr:'Voir les projets de développement',ja:'開発プロジェクトを見る'},
+  'Development toolkit': {fr:'Outils de développement',ja:'開発ツール'},
+  'Practical development work': {fr:'Projets pratiques de développement',ja:'実践的な開発プロジェクト'},
+  'Development projects': {fr:'Projets de développement',ja:'開発プロジェクト'}
+});
+
 document.addEventListener('DOMContentLoaded', () => {
   applyLanguage(currentLanguage);
 
