@@ -18,7 +18,7 @@ const TRANSLATIONS = {
   'SOC L1': {fr:'SOC L1', ja:'SOC L1'},
   'and': {fr:'et', ja:'および'},
   'IAM / identity security': {fr:'IAM / sécurité des identités', ja:'IAM / IDセキュリティ'},
-  'roles. Google Cybersecurity certified and currently progressing through Microsoft Cybersecurity Analyst training, with hands-on projects in incident response, access control, Linux, SQL and Python. A web-development background adds practical application and troubleshooting context.': {fr:'Google Cybersecurity certifié et actuellement en formation Microsoft Cybersecurity Analyst, avec des projets pratiques en réponse aux incidents, contrôle d’accès, Linux, SQL et Python. Mon expérience en développement web apporte un contexte concret sur les applications et le dépannage.', ja:'の職種を目指しています。Google Cybersecurity認定を取得し、現在Microsoft Cybersecurity Analystを学習中です。インシデント対応、アクセス制御、Linux、SQL、Pythonの実践プロジェクトに取り組んでおり、Web開発の経験もアプリケーション理解とトラブルシューティングに活かしています。'},
+  'roles. Google, Microsoft and IBM Cybersecurity Analyst certified, with hands-on projects in incident response, access control, Linux, SQL and Python. A web-development background adds practical application and troubleshooting context.': {fr:'certifié Google, Microsoft et IBM Cybersecurity Analyst, avec des projets pratiques en réponse aux incidents, contrôle d’accès, Linux, SQL et Python. Mon expérience en développement web apporte un contexte concret sur les applications et le dépannage.', ja:'Google、Microsoft、IBM Cybersecurity Analyst認定を取得し、インシデント対応、アクセス制御、Linux、SQL、Pythonの実践プロジェクトに取り組んでいます。Web開発の経験もアプリケーション理解とトラブルシューティングに活かしています。'},
   'View selected projects': {fr:'Voir les projets sélectionnés', ja:'主なプロジェクトを見る'},
   'Cybersecurity portfolio ↗': {fr:'Portfolio cybersécurité ↗', ja:'サイバーセキュリティ・ポートフォリオ ↗'},
   'Print / Save PDF ↓': {fr:'Imprimer / Enregistrer en PDF ↓', ja:'印刷 / PDF保存 ↓'},
@@ -158,7 +158,7 @@ const COMPLETE_TRANSLATIONS = {
   '2026': {fr:'2026', ja:'2026'},
   '2021': {fr:'2021', ja:'2021'},
   '2020': {fr:'2020', ja:'2020'},
-  'Google Cybersecurity · Microsoft Cybersecurity Analyst · Google AI': {fr:'Google Cybersecurity · Microsoft Cybersecurity Analyst · Google AI', ja:'Google Cybersecurity · Microsoft Cybersecurity Analyst · Google AI'}
+  'Google Cybersecurity · Microsoft Cybersecurity Analyst · IBM Cybersecurity Analyst · Google AI': {fr:'Google Cybersecurity · Microsoft Cybersecurity Analyst · IBM Cybersecurity Analyst · Google AI', ja:'Google Cybersecurity · Microsoft Cybersecurity Analyst · IBM Cybersecurity Analyst · Google AI'}
 };
 Object.assign(TRANSLATIONS, COMPLETE_TRANSLATIONS);
 Object.assign(TRANSLATIONS,{
@@ -167,7 +167,7 @@ Object.assign(TRANSLATIONS,{
 'Google Cybersecurity':{fr:'Google Cybersecurity',ja:'Google Cybersecurity'},
 'certification and':{fr:'et une formation',ja:'認定を取得し、'},
 'Microsoft Cybersecurity Analyst':{fr:'Microsoft Cybersecurity Analyst',ja:'Microsoft Cybersecurity Analyst'},
-'training in progress. Hands-on portfolio work covers':{fr:'en cours. Le portfolio pratique couvre',ja:'を現在学習中です。実践ポートフォリオでは'},
+'certification completed. Hands-on portfolio work covers':{fr:'certifications terminées. Le portfolio pratique couvre',ja:'認定を修了しています。実践ポートフォリオでは'},
 'IAM / Microsoft Entra ID':{fr:'IAM / Microsoft Entra ID',ja:'IAM / Microsoft Entra ID'},
 ', incident response, access control, Linux, SQL and Python. Web-development experience adds practical application and troubleshooting context.':{fr:', la réponse aux incidents, le contrôle d’accès, Linux, SQL et Python. L’expérience en développement web apporte aussi un contexte concret sur les applications et le dépannage.',ja:'、インシデント対応、アクセス制御、Linux、SQL、Pythonに取り組んでいます。Web開発経験はアプリケーション理解とトラブルシューティングにも活かしています。'},
 'View Cybersecurity Portfolio ↗':{fr:'Voir le portfolio cybersécurité ↗',ja:'サイバーセキュリティ・ポートフォリオを見る ↗'},
@@ -183,11 +183,11 @@ const RECRUITER_CV_TRANSLATIONS = {
   'Junior Cybersecurity, IAM & Identity Security.': {fr:'Cybersécurité junior, IAM & sécurité des identités.', ja:'ジュニア サイバーセキュリティ・IAM・IDセキュリティ'},
   'Evidence-driven junior cybersecurity profile focused on': {fr:'Profil junior en cybersécurité fondé sur des preuves concrètes, axé sur', ja:'実践的な成果を重視するジュニア サイバーセキュリティ人材として'},
   'IAM / identity security.': {fr:'IAM / sécurité des identités.', ja:'IAM / IDセキュリティに注力しています。'},
-  'Google Cybersecurity certified and currently progressing through Microsoft Cybersecurity Analyst training, with hands-on work across incident response, access control, Linux, SQL, Python and network analysis. A web-development foundation adds application-level troubleshooting context.': {fr:'Certifié Google Cybersecurity et actuellement en formation Microsoft Cybersecurity Analyst, avec des travaux pratiques en réponse aux incidents, contrôle d’accès, Linux, SQL, Python et analyse réseau. Une base en développement web apporte également un contexte concret de dépannage au niveau applicatif.', ja:'Google Cybersecurity認定を取得し、現在Microsoft Cybersecurity Analystを学習中です。インシデント対応、アクセス制御、Linux、SQL、Python、ネットワーク分析の実践経験があり、Web開発の基礎もアプリケーションレベルのトラブルシューティングに活かしています。'},
+  'Google, Microsoft and IBM Cybersecurity Analyst certified, with hands-on work across incident response, access control, Linux, SQL, Python and network analysis. A web-development foundation adds application-level troubleshooting context.': {fr:'Certifié Google, Microsoft et IBM Cybersecurity Analyst, avec des travaux pratiques en réponse aux incidents, contrôle d’accès, Linux, SQL, Python et analyse réseau. Une base en développement web apporte également un contexte concret de dépannage au niveau applicatif.', ja:'Google、Microsoft、IBM Cybersecurity Analyst認定を取得し、インシデント対応、アクセス制御、Linux、SQL、Python、ネットワーク分析の実践経験があります。Web開発の基礎もアプリケーションレベルのトラブルシューティングに活かしています。'},
   'View Security Portfolio ↗': {fr:'Voir le portfolio sécurité ↗', ja:'セキュリティ・ポートフォリオを見る ↗'},
   'GitHub Profile ↗': {fr:'Profil GitHub ↗', ja:'GitHubプロフィール ↗'},
   'Technical evidence': {fr:'Preuves techniques', ja:'技術的な実績'},
-  'Google Cybersecurity · Microsoft in progress': {fr:'Google Cybersecurity · Microsoft en cours', ja:'Google Cybersecurity · Microsoft 学習中'},
+  'Google · Microsoft · IBM Cybersecurity · Completed': {fr:'Google · Microsoft · IBM Cybersecurity · Terminés', ja:'Google · Microsoft · IBM Cybersecurity · 修了'},
   'Junior Cybersecurity Analyst · IAM / Identity Security': {fr:'Analyste cybersécurité junior · IAM / Sécurité des identités', ja:'ジュニア サイバーセキュリティアナリスト · IAM / IDセキュリティ'},
   'Security-first, evidence-driven, with a practical development foundation.': {fr:'La sécurité d’abord, des preuves concrètes et une base pratique en développement.', ja:'セキュリティを軸に、実践的な成果と開発基盤を備えています。'}
 };
@@ -202,7 +202,7 @@ const ACCESSIBILITY_I18N = {
 
 Object.assign(TRANSLATIONS, {
   'Junior Cybersecurity Analyst · IAM / Identity Security · SOC L1': {fr:'Analyste cybersécurité junior · IAM / Sécurité des identités · SOC L1', ja:'ジュニア サイバーセキュリティアナリスト · IAM / IDセキュリティ · SOC L1'},
-  'Google Cybersecurity certified and currently progressing through the Microsoft Cybersecurity Analyst Professional Certificate. Hands-on work includes Microsoft Entra ID and access control, phishing and malware investigation, network segmentation, Linux permissions, SQL security queries and Python automation. Web-development experience adds practical application and troubleshooting context.': {fr:'Certifié Google Cybersecurity et actuellement en cours de Microsoft Cybersecurity Analyst Professional Certificate. Les travaux pratiques couvrent Microsoft Entra ID et le contrôle d’accès, l’investigation phishing et malware, la segmentation réseau, les permissions Linux, les requêtes SQL de sécurité et l’automatisation Python. L’expérience en développement web apporte un contexte concret sur les applications et le dépannage.', ja:'Google Cybersecurity認定を取得し、現在Microsoft Cybersecurity Analyst Professional Certificateを学習中です。実践内容はMicrosoft Entra IDとアクセス制御、フィッシング／マルウェア調査、ネットワーク分離、Linux権限、セキュリティ向けSQLクエリ、Python自動化を含みます。Web開発経験は、アプリケーション理解とトラブルシューティングにも活かしています。'},
+  'Google, Microsoft and IBM Cybersecurity Analyst certificates completed. Hands-on work includes Microsoft Entra ID and access control, phishing and malware investigation, network segmentation, Linux permissions, SQL security queries and Python automation. Web-development experience adds practical application and troubleshooting context.': {fr:'Certificats Google, Microsoft et IBM Cybersecurity Analyst terminés. Les travaux pratiques couvrent Microsoft Entra ID et le contrôle d’accès, l’investigation phishing et malware, la segmentation réseau, les permissions Linux, les requêtes SQL de sécurité et l’automatisation Python. L’expérience en développement web apporte un contexte concret sur les applications et le dépannage.', ja:'Google、Microsoft、IBM Cybersecurity Analyst認定を修了。実践内容はMicrosoft Entra IDとアクセス制御、フィッシング／マルウェア調査、ネットワーク分離、Linux権限、セキュリティ向けSQLクエリ、Python自動化を含みます。Web開発経験は、アプリケーション理解とトラブルシューティングにも活かしています。'},
   'Credential': {fr:'Certification', ja:'資格'},
   'Google Cybersecurity · Completed': {fr:'Google Cybersecurity · Terminé', ja:'Google Cybersecurity · 修了'},
   'Security focus': {fr:'Axes sécurité', ja:'セキュリティ領域'},
