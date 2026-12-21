@@ -277,13 +277,12 @@ Object.assign(TRANSLATIONS, {
     "fr": "LinkedIn ↗",
     "ja": "LinkedIn ↗"
   },
-  "Google Cybersecurity Professional Certificate graduate targeting junior cybersecurity, SOC L1 and IAM roles. Practical training covers Linux access control, SQL security queries, incident response and identity security. Voice annotation and French–English translation experience since 2023 complements a web-development foundation and ongoing Microsoft Cybersecurity Analyst training.": {
-    "fr": "Titulaire du Google Cybersecurity Professional Certificate, je vise des postes junior en cybersécurité, SOC L1 et IAM. Ma formation pratique couvre le contrôle d’accès Linux, les requêtes SQL de sécurité, la réponse aux incidents et la sécurité des identités. Mon expérience en annotation vocale et traduction français–anglais depuis 2023 complète mes bases en développement web et ma formation Microsoft Cybersecurity Analyst en cours.",
-    "ja": "Google Cybersecurity Professional Certificateを修了し、ジュニアのサイバーセキュリティ、SOC L1、IAM職を目指しています。実践学習ではLinuxのアクセス制御、セキュリティ向けSQLクエリ、インシデント対応、IDセキュリティに取り組んでいます。2023年からの音声アノテーションと仏英翻訳の職務経験を持ち、Web開発の基礎と、現在受講中のMicrosoft Cybersecurity Analystの学習も活かしています。"
-  },
-  "Practical case studies in IAM, identity security and SOC L1, supported by web-development projects. Google Cybersecurity Professional Certificate completed; Microsoft Cybersecurity Analyst training in progress. Professional experience since 2023 in voice annotation and French–English translation.": {
-    "fr": "Études de cas pratiques en IAM, sécurité des identités et SOC L1, complétées par des projets de développement web. Google Cybersecurity Professional Certificate terminé ; formation Microsoft Cybersecurity Analyst en cours. Expérience professionnelle depuis 2023 en annotation vocale et traduction français–anglais.",
-    "ja": "IAM、IDセキュリティ、SOC L1の実践ケーススタディとWeb開発プロジェクトを掲載しています。Google Cybersecurity Professional Certificateを修了し、Microsoft Cybersecurity Analystを受講中です。2023年から音声アノテーションと仏英翻訳に従事しています。"
+  "Google, Microsoft and IBM Cybersecurity Analyst certificate graduate targeting junior cybersecurity, SOC L1 and IAM roles. Practical training covers Linux access control, SQL security queries, incident response and identity security. Voice annotation and French–English translation experience since 2023 complements a web-development foundation.",
+  "fr": "Titulaire des certificats Google, Microsoft et IBM Cybersecurity Analyst, je vise des postes junior en cybersécurité, SOC L1 et IAM. Ma formation pratique couvre le contrôle d’accès Linux, les requêtes SQL de sécurité, la réponse aux incidents et la sécurité des identités. Mon expérience en annotation vocale et traduction français–anglais depuis 2023 complète mes bases en développement web.",
+  "ja": "Google、Microsoft、IBM Cybersecurity Analyst認定を取得し、ジュニアのサイバーセキュリティ、SOC L1、IAM職を目指しています。実践学習ではLinuxのアクセス制御、セキュリティ向けSQLクエリ、インシデント対応、IDセキュリティに取り組んでいます。2023年からの音声アノテーションと仏英翻訳の職務経験を持ち、Web開発の基礎も備えています。",
+  "Practical case studies in IAM, identity security and SOC L1, supported by web-development projects. Google, Microsoft and IBM Cybersecurity Analyst certificates completed, plus Google AI course certificates. Professional experience since 2023 in voice annotation and French–English translation.": {
+    "fr": "Études de cas pratiques en IAM, sécurité des identités et SOC L1, complétées par des projets de développement web. Certificats Google, Microsoft et IBM Cybersecurity Analyst terminés, ainsi que les certificats des cours Google AI. Expérience professionnelle depuis 2023 en annotation vocale et traduction français–anglais.",
+    "ja": "IAM、IDセキュリティ、SOC L1の実践ケーススタディとWeb開発プロジェクトを掲載しています。Google、Microsoft、IBM Cybersecurity Analyst認定およびGoogle AIコース修了証を取得済みです。2023年から音声アノテーションと仏英翻訳に従事しています。"
   }
 });
 
