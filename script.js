@@ -429,6 +429,21 @@ Object.assign(TRANSLATIONS, {
   'Development projects': {fr:'Projets de développement',ja:'開発プロジェクト'}
 });
 
+
+Object.assign(TRANSLATIONS,{
+  "Google Cybersecurity Professional Certificate": {fr:"Google Cybersecurity Professional Certificate",ja:"Google Cybersecurity Professional Certificate"},
+  "Microsoft Cybersecurity Analyst Professional Certificate": {fr:"Microsoft Cybersecurity Analyst Professional Certificate",ja:"Microsoft Cybersecurity Analyst Professional Certificate"},
+  "IBM Cybersecurity Analyst Professional Certificate": {fr:"IBM Cybersecurity Analyst Professional Certificate",ja:"IBM Cybersecurity Analyst Professional Certificate"},
+  "Google / Coursera · Completed 2026": {fr:"Google / Coursera · Terminé en 2026",ja:"Google / Coursera · 2026年修了"},
+  "Microsoft / Coursera · Completed 2026": {fr:"Microsoft / Coursera · Terminé en 2026",ja:"Microsoft / Coursera · 2026年修了"},
+  "IBM / Coursera · Completed December 2026": {fr:"IBM / Coursera · Terminé en décembre 2026",ja:"IBM / Coursera · 2026年12月修了"},
+  "Completed December 2026": {fr:"Terminé en décembre 2026",ja:"2026年12月修了"},
+  "Completed — August 2026": {fr:"Terminé — août 2026",ja:"修了 — 2026年8月"},
+  "Microsoft Cybersecurity Analyst Professional Certificate — Completed 2026": {fr:"Microsoft Cybersecurity Analyst Professional Certificate — Terminé en 2026",ja:"Microsoft Cybersecurity Analyst Professional Certificate — 2026年修了"},
+  "IBM Cybersecurity Analyst Professional Certificate — Completed December 2026": {fr:"IBM Cybersecurity Analyst Professional Certificate — Terminé en décembre 2026",ja:"IBM Cybersecurity Analyst Professional Certificate — 2026年12月修了"},
+  "Google AI course certificates (5 courses) — Completed August 2026": {fr:"Certificats de cours Google AI (5 cours) — Terminés en août 2026",ja:"Google AIコース修了証（5コース）— 2026年8月修了"}
+});
+
 document.addEventListener('DOMContentLoaded', () => {
   applyLanguage(currentLanguage);
 
