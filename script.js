@@ -444,6 +444,23 @@ Object.assign(TRANSLATIONS,{
   "Google AI course certificates (5 courses) — Completed August 2026": {fr:"Certificats de cours Google AI (5 cours) — Terminés en août 2026",ja:"Google AIコース修了証（5コース）— 2026年8月修了"}
 });
 
+
+Object.assign(TRANSLATIONS,{
+  "Critical thinking · Problem solving · Project management · Public relations · Teamwork · Time management · Leadership · Effective communication · Technical documentation · Adaptability": {
+    fr:"Esprit critique · Résolution de problèmes · Gestion de projet · Relations publiques · Travail d’équipe · Gestion du temps · Leadership · Communication efficace · Documentation technique · Adaptabilité",
+    ja:"批判的思考 · 問題解決 · プロジェクト管理 · 広報 · チームワーク · 時間管理 · リーダーシップ · 効果的なコミュニケーション · 技術文書作成 · 適応力"
+  },
+  "Adobe XD · Adobe Creative Cloud · Wireframing · Prototyping · Design Thinking · Accessibility fundamentals · SEO basics": {
+    fr:"Adobe XD · Adobe Creative Cloud · Wireframing · Prototypage · Design Thinking · Fondamentaux de l’accessibilité · Bases du SEO",
+    ja:"Adobe XD · Adobe Creative Cloud · ワイヤーフレーム · プロトタイピング · デザイン思考 · アクセシビリティ基礎 · SEO基礎"
+  },
+  "Professional Strengths": {fr:"Atouts professionnels",ja:"ビジネススキル"},
+  "Project management · Public relations · Teamwork · Time management · Leadership · Effective communication · Critical thinking": {
+    fr:"Gestion de projet · Relations publiques · Travail d’équipe · Gestion du temps · Leadership · Communication efficace · Esprit critique",
+    ja:"プロジェクト管理 · 広報 · チームワーク · 時間管理 · リーダーシップ · 効果的なコミュニケーション · 批判的思考"
+  }
+});
+
 document.addEventListener('DOMContentLoaded', () => {
   applyLanguage(currentLanguage);
 
